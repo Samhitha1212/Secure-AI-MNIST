@@ -205,3 +205,31 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.env/
+
+# Model weights
+*.pth
+
+# IDE
+.vscode/
+.idea/
+
+# Data
+data/
+poisoned_data/
+adversarial_data/
+adv_pgd/
+
+
+# OS
+.DS_Store
+Thumbs.db
+
